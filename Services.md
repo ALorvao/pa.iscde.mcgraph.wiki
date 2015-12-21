@@ -28,16 +28,16 @@ Gives the command to highlight a method in McGraphView. For that to happen you n
 
 ###void addListener(McGraphListener)
 
-Adds a McGraphListener to the view. (See [McGraphListener](../../_edit#listeners))
+Adds a McGraphListener to the view. 
 
 ###void removeListener(McGraphListener)
 
-Removes a McGraphListener from the view. (See McGraphListener)
+Removes a McGraphListener from the view. 
 
 ###activateFilter(String)
 
-Activates a McGraphFilter that already exists, using it's ID (See McGraphFilter)
+Activates a McGraphFilter that already exists, using it's ID 
 
 ###deactivateFilter(String)
 
-Deactivates a McGraphFilter that already exists, using it's ID (See McGraphFilter)
+Deactivates a McGraphFilter that already exists, using it's ID 
