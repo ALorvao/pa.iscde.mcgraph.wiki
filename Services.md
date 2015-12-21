@@ -28,7 +28,7 @@ Gives the command to highlight a method in McGraphView. For that to happen you n
 
 ###void addListener(McGraphListener)
 
-Adds a McGraphListener to the view. (See McGraphListener)
+Adds a McGraphListener to the view. (See [McGraphListener](../_edit#listeners))
 
 ###void removeListener(McGraphListener)
 
