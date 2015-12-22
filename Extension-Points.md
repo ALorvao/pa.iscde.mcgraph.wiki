@@ -18,3 +18,12 @@ Click the Pidesco Tool Available in McGraphView and a new Shell will appear. It 
 ![Tool](https://scontent-lhr3-1.xx.fbcdn.net/hphotos-xaf1/v/t34.0-12/12395653_948577955223580_656358691_n.jpg?oh=b42da01f1545aa67817d8af056895148&oe=5679893D)
 
 ##McGraph Layout
+
+This Extension point allows the user to change the style of the nodes. This can be done by implementing the McGraphLayout interface, that has one method:
+
+###IFigure acceptFigure(ClassElement, MethodDeclaration)
+Creates a IFigure. The IFigure can be customised for a specific ClassElement or MethodDeclaration. If it returns null the node will not be changed.
+
+###Overall Layout
+To change the overall layout of the view click the Pidesco Tool called "McGraph Layout" available in McGraphView and a new Shell will appear. It has 4 layouts, the user can pick one and it will change the layout to it.
+![TOOL](http://i.imgur.com/f1CGxHl.jpg)
