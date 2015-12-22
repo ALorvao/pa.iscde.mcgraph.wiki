@@ -26,4 +26,5 @@ Creates a IFigure. The IFigure can be customised for a specific ClassElement or 
 
 ###Overall Layout
 To change the overall layout of the view click the Pidesco Tool called "McGraph Layout" available in McGraphView and a new Shell will appear. It has 4 layouts, the user can pick one and it will change the layout to it.
-![TOOL](http://i.imgur.com/f1CGxHl.jpg)
+
+###![TOOL](http://i.imgur.com/f1CGxHl.jpg)
