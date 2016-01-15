@@ -20,12 +20,16 @@ Your extension will apear in this window, so that you can activate it. You can a
 
 ##McGraph Layout
 
-This Extension point allows the user to change the style of the nodes. This can be done by implementing the McGraphLayout interface, that has one method:
+This Extension point allows the user to change the style of the nodes. This can be done by implementing the McGraphLayout interface, that has three methods:
 
-###IFigure acceptFigure(ClassElement, MethodDeclaration)
-Creates a IFigure. The IFigure can be customised for a specific ClassElement or MethodDeclaration. If it returns null the node will not be changed.
+###Color getBackgroundColor(ClassElement c, MethodDeclaration md)
+Returns the background color for a specific ClassElement or MethodDeclaration. It is used to change a graphnode color.
 
-###Overall Layout
-To change the overall layout of the view click the Pidesco Tool available in McGraphView and a new Shell will appear. It has 4 layouts, the user can pick one and it will change the layout to it.
+###boolean isChangeableNode(ClassElement c, MethodDeclaration md)
+Condition for the nodes. If it returns true then a node can be changed/customized.
 
-###![TOOL](http://i.imgur.com/f1CGxHl.jpg)
+###Color getForegroundColor(ClassElement c, MethodDeclaration md)
+Returns the foreground color for a specific ClassElement or MethodDeclaration. It is used to change a graphnode font color which is useful for darker background colors.
+	 
+###How to use
+To change the layout of the view click the Pidesco Tool available in McGraphView and a new Shell will appear. 
